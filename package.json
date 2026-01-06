@@ -1,0 +1,14 @@
+{
+  "name": "astar",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/main.ts",
+    "start:4dir": "bun run src/main.ts --directions=4",
+    "start:8dir": "bun run src/main.ts --directions=8"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}
